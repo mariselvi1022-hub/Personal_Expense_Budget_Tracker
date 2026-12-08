@@ -31,28 +31,12 @@ Personal_Expense_Budget_Tracker/
 ├── README.md
 └── .gitignore
 ```
+## How to Run
 
-## How to run on Windows
-
-1. Download and extract `Personal_Expense_Budget_Tracker.zip`.
-2. Open the extracted `Personal_Expense_Budget_Tracker` folder.
-3. In File Explorer, click the address bar, type `cmd`, and press Enter. This opens Command Prompt in the project folder.
-4. Check Python:
-
+1. Clone the repository:
    ```bash
-   python --version
-   ```
-
-   You should see Python 3.10 or a newer version. If `python` is not recognized, install Python from https://www.python.org/downloads/ and select **Add Python to PATH** during installation.
-
-5. Run the application:
-
-   ```bash
-   python main.py
-   ```
-
-6. Type a menu number and press Enter. Choose `6` to exit.
-
+   git clone [https://github.com/mariselvi1022-hub/Personal_Expense_Budget_Tracker.git](https://github.com/mariselvi1022-hub/Personal_Expense_Budget_Tracker.git)
+   cd Personal_Expense_Budget_Tracker
 ## How to run in VS Code
 
 1. Extract the ZIP file.
