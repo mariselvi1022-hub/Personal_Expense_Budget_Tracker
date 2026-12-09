@@ -31,12 +31,7 @@ Personal_Expense_Budget_Tracker/
 ├── README.md
 └── .gitignore
 ```
-## How to Run
 
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/mariselvi1022-hub/Personal_Expense_Budget_Tracker.git](https://github.com/mariselvi1022-hub/Personal_Expense_Budget_Tracker.git)
-   cd Personal_Expense_Budget_Tracker
 ## How to run in VS Code
 
 1. Extract the ZIP file.
